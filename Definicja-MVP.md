@@ -1,4 +1,4 @@
-# Wymagania biznesowe MVP — Monitor Danych Blockchain
+# Wymagania biznesowe MVP
 
 ## 1. Cel produktu
 
