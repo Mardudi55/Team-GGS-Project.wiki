@@ -6,10 +6,6 @@
 
 Aplikacja będzie łączyć się z publiczną siecią testową Ethereum (Sepolia), monitoruje ją w czasie rzeczywistym, gromadzi dane o blokach i transakcjach, a następnie prezentuje wyniki w konsoli oraz generuje raport końcowy. Uzyte zostaną następujące API do połączenia z siecią:
 
-
-
----
-
 ## 2. Wymagania funkcjonalne (Must-Have MVP)
 
 ### 2.1 Technologia użyta do budowy aplikacji
@@ -24,8 +20,8 @@ Aplikacja będzie łączyć się z publiczną siecią testową Ethereum (Sepolia
 
 | Technologia |                            Wartościowe linki                            |
 |:-----------:|:-----------------------------------------------------------------------:|
-| Etherscan   | - [https://etherscan.io/apis](https://etherscan.io/apis)<br>- [https://docs.etherscan.io/introduction](https://docs.etherscan.io/introduction) |
-| Alchemy     | - link1<br>-link2                                                       |
+| Etherscan   | [https://etherscan.io/apis](https://etherscan.io/apis)<br>[https://docs.etherscan.io/introduction](https://docs.etherscan.io/introduction) |
+| Alchemy     | [https://www.alchemy.com/](https://www.alchemy.com/)<br>[https://www.alchemy.com/docs](https://www.alchemy.com/docs) |
 
 - System pobiera dane dla co najmniej 100 najnowszych bloków.
 - Dla każdego bloku gromadzone są trzy pola: numer bloku, hash bloku, liczba transakcji w bloku.
@@ -37,17 +33,17 @@ Aplikacja będzie łączyć się z publiczną siecią testową Ethereum (Sepolia
 - Aplikacja na bieżąco wyświetla w konsoli dane każdego nowo przetworzonego bloku i monitorowanej transakcji.
 - Wyświetlane informacje są czytelne i zawierają wszystkie wymagane pola danych.
 - Do formatowania danych w konsoli zostanie użyte:
-  - [SLF4J]() -fasada loggera
-  - [Logback]() - backend loggera
-  - [jansi]() - dla kolorowania tekstu
-
+  - [SLF4J](https://www.slf4j.org/manual.html) -fasada loggera,
+  - [Logback](https://logback.qos.ch/documentation.html) - backend loggera,
+  - [jansi](https://fusesource.github.io/jansi/) - kolorowanie tekstu w konsoli.
 
 ### 2.5 Raport podsumowujący
 
 - Po zakończeniu działania aplikacji (wyłączeniu) generowany jest tekstowy raport podsumowujący.
-- Raport zawiera co najmniej: łączną liczbę przetworzonych bloków, łączną liczbę przetworzonych transakcji oraz kluczowe statystyki zagregowane.
-
----
+- Raport zawiera co najmniej:
+  - łączną liczbę przetworzonych bloków,
+  - łączną liczbę przetworzonych transakcji
+  - kluczowe statystyki zagregowane.
 
 ## 3. Wymagania niefunkcjonalne
 
@@ -82,19 +78,9 @@ Aplikacja musi być zbudowana w modelu trójwarstwowym:
 - W przypadku przekroczenia limitów API (rate limiting) stosowane jest opóźnienie (`Thread.sleep()`).
 - Wszelkie błędy krytyczne logowane są do konsoli z czytelnym komunikatem.
 
-### 3.5 Kontrola wersji i współpraca
+### 3.5 Zespół i współpraca
 
-- Projekt prowadzony jest w repozytorium GitHub z zastosowaniem Git-Flow: gałąź `main` (stabilna), gałęzie `feature/*` dla każdej nowej funkcji.
-- Scalanie kodu odbywa się wyłącznie przez Pull Requesty, które musi zatwierdzić co najmniej jeden inny członek zespołu.
-- Każdy commit musi mieć opisowy komunikat w języku angielskim.
-
-### 3.6 Ograniczenia czasowe i zespołowe
-
-- Zespół liczy 3–4 osoby.
-- Szacowany łączny nakład pracy: 60 godzin.
-- Projekt prowadzony metodologią uproszczonego Scruma: Daily Scrum + narzędzia do planowania (np. GitHub Projects, Trello).
-
----
+[Strona wiki poświęcona tematowi](https://github.com/Mardudi55/Team-GGS-Project/wiki/)
 
 ## 4. Poza zakresem MVP (Out-of-Scope)
 
