@@ -84,4 +84,9 @@ Aplikacja musi być zbudowana w modelu trójwarstwowym:
 
 ## 4. Poza zakresem MVP (Out-of-Scope)
 
-Poniższe elementy są świadomie wykluczone z MVP, ale stanowią potencjalne usprawnienia w kolejnych iteracjach: zapis raportów do pliku CSV/JSON, integracja z bazą danych, monitorowanie mempoola, śledzenie cen gazu (Gas Tracker), dashboard graficzny, monitorowanie Smart Contractów przez The Graph.
+Poniższe elementy są świadomie wykluczone z MVP, ale stanowią potencjalne usprawnienia w kolejnych iteracjach:
+- zapis raportów do pliku CSV/JSON,
+- integracja z bazą danych, monitorowanie mempoola,
+- śledzenie cen gazu (Gas Tracker),
+- dashboard graficzny,
+- monitorowanie Smart Contractów przez The Graph.
