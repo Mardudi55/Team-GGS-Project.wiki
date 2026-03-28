@@ -1,7 +1,5 @@
 # Wymagania biznesowe MVP — Monitor Danych Blockchain
 
----
-
 ## 1. Cel produktu
 
 Aplikacja będzie łączyć się z publiczną siecią testową Ethereum (Sepolia), monitoruje ją w czasie rzeczywistym, gromadzi dane o blokach i transakcjach, a następnie prezentuje wyniki w konsoli oraz generuje raport końcowy. Uzyte zostaną następujące API do połączenia z siecią:
@@ -80,7 +78,7 @@ Aplikacja musi być zbudowana w modelu trójwarstwowym:
 
 ### 3.5 Zespół i współpraca
 
-[Strona wiki poświęcona tematowi](https://github.com/Mardudi55/Team-GGS-Project/wiki/)
+[Strona wiki poświęcona tematowi](https://github.com/Mardudi55/Team-GGS-Project/wiki/Zesp%C3%B3%C5%82-i-wsp%C3%B3%C3%B3%C5%82praca)
 
 ## 4. Poza zakresem MVP (Out-of-Scope)
 
