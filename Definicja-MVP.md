@@ -78,7 +78,7 @@ Aplikacja musi być zbudowana w modelu trójwarstwowym:
 
 ### 3.5 Zespół i współpraca
 
-[Strona wiki poświęcona tematowi](https://github.com/Mardudi55/Team-GGS-Project/wiki/Zesp%C3%B3%C5%82-i-wsp%C3%B3%C3%B3%C5%82praca)
+[Strona wiki poświęcona tematowi](https://github.com/Mardudi55/Team-GGS-Project/wiki/Zesp%C3%B3%C5%82-i-wsp%C3%B3%C5%82praca)
 
 ## 4. Poza zakresem MVP (Out-of-Scope)
 
@@ -86,5 +86,5 @@ Poniższe elementy są świadomie wykluczone z MVP, ale stanowią potencjalne us
 - zapis raportów do pliku CSV/JSON,
 - integracja z bazą danych, monitorowanie mempoola,
 - śledzenie cen gazu (Gas Tracker),
-- dashboard graficzny,
+- dashboard graficzny,ł
 - monitorowanie Smart Contractów przez The Graph.
