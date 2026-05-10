@@ -5,5 +5,6 @@
 - [Definition of MVP business requirements based on B2C2 customer requirements](./MVP-Definition)
 - [Version Control and Collaboration](./Version-Control-and-Collaboration)
 - [UML Diagrams](./UML-Diagrams)
+- [Node Providers Analysis](./Node-Providers-Analysis)
 
 
