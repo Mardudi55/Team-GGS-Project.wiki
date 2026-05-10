@@ -1,35 +1,36 @@
-## Kontrola wersji i współpraca
+## Version Control and Collaboration
 
-Projekt prowadzony jest w centralnym repozytorium GitHub. Obowiązuje spójny Git-Flow oparty na dwóch typach gałęzi:
+The project is maintained in a central GitHub repository. A consistent Git-Flow is applied, based on two types of branches:
 
-- **`main`**, gdzie gałąź stabilna, zawiera wyłącznie kod zatwierdzony i przetestowany,
-- **`feature`**, gdzie każdy nowy element funkcjonalny rozwijany jest na osobnej gałęzi.
+- **`main`**, the stable branch, containing only approved and tested code,
+- **`feature`**, where each new functional element is developed on a separate branch.
 
-Scalanie kodu z gałęzią `main` odbywa się wyłącznie przez **Pull Requesty**. Każdy PR musi zostać zatwierdzony przez co najmniej jednego innego członka zespołu przed scaleniem. Służy to wzajemnemu przeglądowi kodu (code review) i zapewnieniu jakości.
+Merging code into the `main` branch is done exclusively via **Pull Requests**. Each PR must be approved by at least one other team member before merging. This serves the purpose of mutual code review and quality assurance.
 
-Każdy commit musi posiadać opisowy komunikat w języku _<TBD>_, zwięźle opisujący wprowadzoną zmianę (np. `Add block fetching service`, `Fix null pointer in transaction parser`).
+Each commit must have a descriptive message in _<TBD>_, concisely describing the introduced change (e.g., `Add block fetching service`, `Fix null pointer in transaction parser`).
 
-Dokumentacja niefunkcjonalna projektu (architektura, stos technologiczny, Git-Flow, metodologia) prowadzona jest w **GitHub Wiki** repozytorium.
+The non-functional documentation of the project (architecture, technology stack, Git-Flow, methodology) is maintained in the repository's **GitHub Wiki**.
 
 
-## Ograniczenia czasowe i organizacja zespołu
+## Time Constraints and Team Organization
 
-- Zespół liczy **5 osób**.
-- Spotkania twarzą w twarz podczas których odbędzie się zamknięcie i otwarcie sprintu organizowanę są co czwartek o 12:00.
-- W razie potrzeby dodatkowe spotkania, komunikacja i pytania będą realizowane online przez platformy Github, Discord, Messenger oraz osobiście pomiędzy zajęciami na uczelni.
-- **GitHub Projects** - tablica Kanban do zarządzania zadaniami (backlog, in progress, done). Każde zadanie reprezentowane jest jako Issue powiązane z odpowiednim Pull Requestem.
-- Projekt realizowany jest zgodnie z uproszczoną metodologią Scrum, dostosowaną do akademickiego charakteru przedsięwzięcia.
-Praca podzielona jest na sprinty. Każdy sprint obejmuje:
+- The team consists of **5 members**.
+- Face-to-face meetings, during which the closing and opening of a sprint takes place, are organized every Thursday at 12:00 PM.
+- If necessary, additional meetings, communication, and questions will be handled online via GitHub, Discord, Messenger, and in person between university classes.
+- **GitHub Projects** - a Kanban board for task management (backlog, in progress, done). Each task is represented as an Issue linked to the corresponding Pull Request.
+- The project is executed in accordance with a simplified Scrum methodology, tailored to the academic nature of the endeavor.
 
-  1. **Sprint Planning** - zespół wspólnie wybiera zadania z backlogu na dany sprint, szacuje ich złożoność i przydziela odpowiedzialność poszczególnym członkom.
-  2. **Praca indywidualna / w parach** - realizacja zadań na gałęziach `feature`, regularne commity, otwieranie Pull Requestów.
-  3. **Code Review** - każdy PR przeglądany jest przez co najmniej jedną osobę spoza autora przed scaleniem.
-  4. **Sprint Review & Retrospective** - krótkie spotkanie podsumowujące: co zostało zrealizowane, co przeszkadzało, co poprawić w kolejnym sprincie.
+Work is divided into sprints. Each sprint includes:
 
-### Definicja ukończenia zadania (Definition of Done)
+  1. **Sprint Planning** - the team collaboratively selects tasks from the backlog for a given sprint, estimates their complexity, and assigns responsibility to individual members.
+  2. **Individual / Pair work** - execution of tasks on `feature` branches, regular commits, opening Pull Requests.
+  3. **Code Review** - each PR is reviewed by at least one person other than the author before merging.
+  4. **Sprint Review & Retrospective** - a short summary meeting: what was accomplished, what were the obstacles, what to improve in the next sprint.
 
-Zadanie uznaje się za ukończone, gdy:
-- kod jest zcommitowany na gałęzi `feature`,
-- PR został zatwierdzony przez co najmniej jednego członka zespołu,
-- kod został scalony z `main`,
-- zadanie zostało zamknięte na tablicy GitHub Projects.
+### Definition of Done
+
+A task is considered done when:
+- the code is committed to a `feature` branch,
+- the PR has been approved by at least one team member,
+- the code has been merged into `main`,
+- the task has been closed on the GitHub Projects board.
