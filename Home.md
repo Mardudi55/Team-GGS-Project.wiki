@@ -6,5 +6,6 @@
 - [Version Control and Collaboration](./Version-Control-and-Collaboration)
 - [UML Diagrams](./UML-Diagrams)
 - [Node Providers Analysis](./Node-Providers-Analysis)
+- [Business Logic Layer] (./Business-Logic-Layer-(BLL))
 
 
