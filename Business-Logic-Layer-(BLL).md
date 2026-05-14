@@ -1,4 +1,4 @@
-# Technical Documentation: Business Logic Layer (BLL)
+# Business Logic Layer (BLL)
 
 ## 1. Layer Overview
 The Business Logic Layer (BLL) acts as an intermediary between the **Access Layer** (Data Retrieval) and the **Presentation Layer**. Its primary responsibility is to transform raw Ethereum blockchain data into structured reports and calculate essential network statistics.
