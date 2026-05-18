@@ -5,7 +5,7 @@ The application was developed using Java and follows a layered architecture sepa
 The project integrates Ethereum blockchain communication mechanisms, automated testing tools, structured logging systems, and code quality analysis utilities.
 
 
-## 1. Java 11+
+## 1. Java 21+
 
 Java was selected as the primary programming language due to its platform independence, mature ecosystem, strong object-oriented programming support, and extensive tooling available for backend application development.
 
